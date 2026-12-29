@@ -666,8 +666,8 @@ function App() {
                 <div className="tl-dot" />
                 <div className="tl-content">
                   <h4>VIT Chetak Hackathon</h4>
-                  <div className="org">MIT-WPU · Hackathon Participant</div>
-                  <p>Participated in the VIT Chetak hackathon hosted at MIT-WPU, collaborating on a time-bound problem-solving and prototype-building challenge.</p>
+                  <div className="org">ADT · Hackathon Participant</div>
+                  <p>Participated in the VIT Chetak hackathon hosted at ADT, collaborating on a time-bound problem-solving and prototype-building challenge.</p>
                 </div>
               </div>
 
