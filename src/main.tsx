@@ -95,18 +95,31 @@ const skillGroups = [
   },
   {
     number: '05',
-    title: 'APIs & INTEGRATIONS',
-    description: 'External services and platform integrations',
+    title: 'CLOUD & DEPLOYMENT',
+    description: 'Platforms and container tooling used in projects',
     skills: [
-      'Gemini',
-      'Groq',
-      'Razorpay',
-      'Gmail',
-      'Google Sheets'
+      'Google Cloud Console',
+      'Google Cloud Pub/Sub',
+      'Docker',
+      'Render',
+      'Vercel'
     ]
   },
   {
     number: '06',
+    title: 'APIs & INTEGRATIONS',
+    description: 'External services and platform integrations',
+    skills: [
+      'Gmail API',
+      'Google Sheets API',
+      'Gemini',
+      'Groq',
+      'Razorpay',
+      'PayPal (sandbox configuration)'
+    ]
+  },
+  {
+    number: '07',
     title: 'TOOLS & CONCEPTS',
     description: 'Engineering workflow and fundamentals',
     skills: [
@@ -116,7 +129,8 @@ const skillGroups = [
       'DSA',
       'OOP',
       'DBMS',
-      'Operating Systems'
+      'Operating Systems',
+      'Computer Networks'
     ]
   }
 ]
@@ -527,6 +541,9 @@ function App() {
                     </h3>
                   </div>
 
+                  <p className="pc-summary">{project.summary}</p>
+                  <div className="pc-stack">{project.stack.join(' · ')}</div>
+
                 </div>
 
                 <div className="pc-right">
@@ -648,6 +665,15 @@ function App() {
               <div className="tl-item">
                 <div className="tl-dot" />
                 <div className="tl-content">
+                  <h4>VIT Chetak Hackathon</h4>
+                  <div className="org">MIT-WPU · Hackathon Participant</div>
+                  <p>Participated in the VIT Chetak hackathon hosted at MIT-WPU, collaborating on a time-bound problem-solving and prototype-building challenge.</p>
+                </div>
+              </div>
+
+              <div className="tl-item">
+                <div className="tl-dot" />
+                <div className="tl-content">
                   <h4>SolarSleuth — Solar Performance Diagnostics</h4>
                   <div className="org">Globathon 2026 · SRM Energy Track — Top 7 of 113</div>
                   <p>Built an energy-tech diagnostic prototype comparing expected and actual inverter generation, with telemetry schema mapping and root-cause probability outputs.</p>
@@ -730,8 +756,11 @@ function App() {
             <div className="learning-grid">
 
               {[
-                'Backend Engineering',
-                'Docker & Deployment',
+                'LLM Engineering & Agentic Workflows',
+                'Cloud-Native Fundamentals',
+                'Kubernetes & Container Orchestration',
+                'Prometheus & Observability',
+                'Cloud Deployment & CI/CD',
                 'Operating Systems',
                 'Computer Networks',
                 'DBMS',
@@ -838,14 +867,28 @@ function App() {
               {selected.name}
             </h2>
 
-            <p>
-              {selected.body}
+            <p className="detail-summary">
+              {selected.summary}
             </p>
 
-            <h4>
-              DETAILS
-            </h4>
+            <h4>THE PROBLEM</h4>
+            <p>{selected.problem}</p>
 
+            <h4>THE SOLUTION</h4>
+            <p>{selected.solution}</p>
+
+            <h4>MY CONTRIBUTION</h4>
+            <p>{selected.contribution}</p>
+
+            <h4>TECH STACK</h4>
+            <div className="detail-stack">
+              {selected.stack.map(item => (
+                <span className="detail-chip" key={item}>{item}</span>
+              ))}
+            </div>
+
+            <h4>TESTING & EVIDENCE</h4>
+            <p>{selected.evidence}</p>
             <ul>
               {selected.bullets.map(bullet => (
                 <li key={bullet}>
