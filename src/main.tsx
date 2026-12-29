@@ -37,11 +37,11 @@ const terminalLines = [
   },
   {
     command: 'scan --focus',
-    result: 'backend + full-stack + security'
+    result: 'backend systems + APIs + automation'
   },
   {
     command: 'scan --status',
-    result: 'building practical applications'
+    result: 'shipping projects with real-world workflows'
   },
   {
     command: 'status',
@@ -63,18 +63,20 @@ const skillGroups = [
   },
   {
     number: '02',
-    title: 'BACKEND',
-    description: 'Server-side development and APIs',
+    title: 'BACKEND & APIs',
+    description: 'Server-side development and integrations',
     skills: [
       'Node.js',
       'Express.js',
-      'Flask'
+      'Flask',
+      'Spring Boot',
+      'REST APIs'
     ]
   },
   {
     number: '03',
-    title: 'FRONTEND',
-    description: 'Modern web interfaces and applications',
+    title: 'WEB',
+    description: 'Application development',
     skills: [
       'React',
       'TypeScript',
@@ -100,7 +102,7 @@ const skillGroups = [
       'Groq',
       'Razorpay',
       'Gmail',
-      'WhatsApp'
+      'Google Sheets'
     ]
   },
   {
@@ -112,7 +114,9 @@ const skillGroups = [
       'GitHub',
       'Postman',
       'DSA',
-      'Backend Engineering'
+      'OOP',
+      'DBMS',
+      'Operating Systems'
     ]
   }
 ]
@@ -322,10 +326,9 @@ function App() {
 
             <p className="title-line">
               Third-year B.Tech Information Technology student
-              at PICT, interested in{' '}
-              <b>full-stack and backend development</b>{' '}
-              and building practical applications with Java,
-              Python, JavaScript, Node.js and React.
+              at PICT, focused on{' '}
+              <b>backend engineering, APIs and data-driven applications</b>{' '}
+              built with Java, Python, Node.js and databases.
             </p>
 
 
@@ -383,13 +386,13 @@ function App() {
               <p>
                 I’m a third-year B.Tech Information Technology
                 student at Pune Institute of Computer Technology.
-                I enjoy taking practical problems and turning
-                them into working systems — from a published
-                Python security tool to scheduling,
-                payment-recovery and business-automation
-                projects. I’m strengthening my backend
-                engineering and DSA fundamentals while
-                continuing to build full-stack applications.
+                I enjoy turning practical problems into working software —
+                especially backend services, API integrations,
+                data workflows and automation. My projects span
+                energy diagnostics, small-business operations,
+                payment recovery, scheduling and developer
+                security. I’m continuing to strengthen my
+                backend engineering and DSA fundamentals.
               </p>
 
             </div>
@@ -518,17 +521,11 @@ function App() {
 
                 <div className="pc-left">
 
-                  <a
-                    className="project-title"
-                    href={project.link}
-                    target="_blank"
-                    rel="noreferrer"
-                    onClick={event => event.stopPropagation()}
-                  >
+                  <div className="project-title">
                     <h3>
                       {project.name}
                     </h3>
-                  </a>
+                  </div>
 
                 </div>
 
@@ -547,6 +544,18 @@ function App() {
                       onClick={event => event.stopPropagation()}
                     >
                       GitHub ↗
+                    </a>
+                  )}
+
+                  {project.liveLink && (
+                    <a
+                      className="project-link"
+                      href={project.liveLink}
+                      target="_blank"
+                      rel="noreferrer"
+                      onClick={event => event.stopPropagation()}
+                    >
+                      Live ↗
                     </a>
                   )}
 
@@ -848,6 +857,17 @@ function App() {
                   rel="noreferrer"
                 >
                   View PyPI ↗
+                </a>
+              )}
+
+              {selected.liveLink && (
+                <a
+                  className="btn"
+                  href={selected.liveLink}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open Live App ↗
                 </a>
               )}
 
