@@ -20,11 +20,11 @@ const sections = [
  *
  * public/
  *   resume/
- *     F24IT043_RevaKale_Resume.pdf
+ *     Reva_Kale_Resume.pdf
  *
  * Files inside public/ are served from the root URL.
  */
-const resume = '/resume/F24IT043_RevaKale_Resume.pdf'
+const resume = '/resume/Reva_Kale_Resume.pdf'
 
 const terminalLines = [
   {
@@ -968,7 +968,7 @@ function App() {
                 <a
                   className="btn primary"
                   href={resume}
-                  download="F24IT043_RevaKale_Resume.pdf"
+                  download="Reva_Kale_Resume.pdf"
                 >
                   Download Resume ↓
                 </a>
@@ -999,7 +999,7 @@ function App() {
               {' '}
 
               <code>
-                /public/resume/F24IT043_RevaKale_Resume.pdf
+                /public/resume/Reva_Kale_Resume.pdf
               </code>
 
             </div>
