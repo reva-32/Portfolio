@@ -874,16 +874,6 @@ function App() {
               ))}
             </div>
 
-            <h4>TESTING & EVIDENCE</h4>
-            <p>{selected.evidence}</p>
-            <ul>
-              {selected.bullets.map(bullet => (
-                <li key={bullet}>
-                  {bullet}
-                </li>
-              ))}
-            </ul>
-
             <div className="detail-actions">
 
               {selected.link && (
