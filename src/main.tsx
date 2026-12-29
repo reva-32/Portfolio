@@ -108,8 +108,8 @@ const skillGroups = [
   },
   {
     number: '06',
-    title: 'APIs & INTEGRATIONS',
-    description: 'External services and platform integrations',
+    title: 'AI & DATA SYSTEMS',
+    description: 'Applied AI, machine learning and federated systems',
     skills: [
       'Gmail API',
       'Google Sheets API',
