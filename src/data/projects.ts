@@ -50,7 +50,8 @@ export const projects: Project[] = [
       'Recovery is only marked complete after verified Razorpay payment confirmation.',
       'AI recommendations pass through deterministic policy checks; AI does not directly execute payment actions.'
     ],
-    link: 'https://github.com/reva-32/Resurrect'
+    link: 'https://github.com/reva-32/Resurrect',
+    liveLink: 'https://resurrect-one.vercel.app/'
   },
   {
     key: 'scheduler',
@@ -68,7 +69,8 @@ export const projects: Project[] = [
       'Room-allocation tests verify capacity and prevent simultaneous room reuse.',
       'Publication and swap flows revalidate constraints before changes are applied.'
     ],
-    link: 'https://github.com/reva-32/timetable_system'
+    link: 'https://github.com/reva-32/timetable_system',
+    liveLink: 'https://timetable-system-6745.onrender.com'
   },
   {
     key: 'solar-sleuth',
@@ -84,7 +86,8 @@ export const projects: Project[] = [
       'Normalizes incoming telemetry into a consistent schema before analysis.',
       'Compares expected and actual generation using aligned time-series readings.',
       'Returns root-cause probabilities as investigation signals, not confirmed fault diagnoses.'
-    ]
+    ],
+    link: 'https://github.com/DJ-007-WEB/globathon'
   },
   {
     key: 'quantumlab',
@@ -101,6 +104,7 @@ export const projects: Project[] = [
       'Returns circuit and result data for visualization.',
       'Focuses on making quantum experiments easier to run and inspect.'
     ],
+    link: 'https://github.com/DJ-007-WEB/Corkscrew_SIH26',
     liveLink: 'https://corkscrew-sih-26.vercel.app/'
   },
   {
@@ -122,20 +126,21 @@ export const projects: Project[] = [
     pypiLink: 'https://pypi.org/project/devguard-cli/1.0.1/'
   },
   {
-    key: 'federated',
-    status: 'RESEARCH PROTOTYPE · IN PROGRESS',
-    name: 'Federated Brain MRI Classification',
-    summary: 'A research prototype exploring collaborative brain-MRI classification while keeping hospital data local and aggregating model updates centrally.',
-    problem: 'Medical datasets held by separate institutions may be difficult to pool because of privacy, governance and data-sharing constraints. A federated approach allows sites to train locally and share model updates instead of raw scans.',
-    solution: 'The repository includes a four-class MRI classification pipeline using EfficientNetB0 transfer learning and federated aggregation utilities, including weighted FedAvg, Multi-Krum selection and coordinate-wise trimmed-mean aggregation.',
-    contribution: 'Contributed to the federated aggregation and evaluation workflow. This is an in-progress research prototype; model accuracy figures in the README are expected targets, not independently reproduced results, so they are not presented as achieved performance.',
-    stack: ['Python', 'TensorFlow/Keras', 'EfficientNetB0', 'NumPy', 'Federated Learning'],
-    evidence: 'The repository includes unit tests for weighted FedAvg, coordinate-wise trimmed mean and Multi-Krum outlier selection. No achieved test accuracy or clinical performance claim is made.',
+    key: 'fedence',
+    status: 'RESEARCH PROTOTYPE · IN DEVELOPMENT',
+    name: 'FeDence — Cross-Bank Federated Fraud Intelligence',
+    summary: 'A research prototype exploring whether multiple banks can collaboratively train fraud-detection models without pooling their raw transaction records.',
+    problem: 'Fraud patterns can cross institutional boundaries: for example, coordinated transfers or mule-account activity may involve accounts at more than one bank. Each institution has only a partial view, while centralising customer-level transaction data raises privacy, governance and data-sharing concerns.',
+    solution: 'FeDence explores horizontal federated learning: participating bank clients train against their own local transaction data and contribute model updates to a federation workflow. The current repository implements a four-client synthetic banking simulation with NVIDIA FLARE and XGBoost, alongside local-versus-federated comparison scripts. The intended real-world scenario is cross-bank risk intelligence; the current implementation is a research simulation, not a live bank integration.',
+    contribution: 'Working on the federated banking workflow and its evaluation. The repository includes synthetic-data auditing and preparation, a four-bank NVIDIA FLARE federation runner, federated XGBoost model comparison against per-bank local baselines, and separate baseline experiments on BAF, NVIDIA and Elliptic++ datasets. Elliptic++ scripts also compare local-feature and local-plus-aggregate-feature experiments. The project remains in development.',
+    stack: ['Python', 'XGBoost', 'NVIDIA FLARE', 'Pandas', 'Scikit-learn', 'Federated Learning'],
+    evidence: 'Code in the repository defines the synthetic four-bank federation and evaluation scripts. It also contains baseline pipelines for BAF, NVIDIA and Elliptic++. The checked-in repository does not include the source datasets or generated result files, so no performance improvement, completed benchmark result, real-bank participation or production deployment is claimed.',
     bullets: [
-      'Supports four MRI image labels: glioma, meningioma, no tumor and pituitary.',
-      'Includes robust aggregation helpers intended to reduce the influence of outlier client updates.',
-      'Keeps the work clearly labelled as a research prototype rather than a validated medical tool.'
+      'Uses a synthetic four-bank setting to prototype horizontal federated model training without combining raw customer rows into one central training table.',
+      'Includes scripts to compare federated XGBoost predictions with local XGBoost baselines on the same held-out bank customers.',
+      'Includes separate fraud-baseline workflows for BAF, NVIDIA and Elliptic++ datasets, with chronological validation/test splits where defined.',
+      'Explores cross-bank scenarios such as coordinated transfers and mule-account patterns as the motivation; these are not yet detected through a production multi-bank network.'
     ],
-    link: 'https://github.com/Shravani-Kale1209/Federated-learning'
+    link: 'https://github.com/reva-32/FeDence'
   }
 ];
