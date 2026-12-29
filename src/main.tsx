@@ -645,6 +645,24 @@ function App() {
 
               </div>
 
+              <div className="tl-item">
+                <div className="tl-dot" />
+                <div className="tl-content">
+                  <h4>SolarSleuth — Solar Performance Diagnostics</h4>
+                  <div className="org">Globathon 2026 · SRM Energy Track — Top 7 of 113</div>
+                  <p>Built an energy-tech diagnostic prototype comparing expected and actual inverter generation, with telemetry schema mapping and root-cause probability outputs.</p>
+                </div>
+              </div>
+
+              <div className="tl-item">
+                <div className="tl-dot" />
+                <div className="tl-content">
+                  <h4>QuantumLab — Interactive Quantum Computing</h4>
+                  <div className="org">Smart India Hackathon 2026 — Round 1 Selected</div>
+                  <p>Worked on a Python and Qiskit-backed platform connecting quantum circuit workflows to live visualizations.</p>
+                </div>
+              </div>
+
             </div>
 
           </section>
