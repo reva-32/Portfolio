@@ -69,24 +69,12 @@ const skillGroups = [
       'Node.js',
       'Express.js',
       'Flask',
-      'FastAPI',
       'Spring Boot',
-      'REST APIs'
+      'REST API Design'
     ]
   },
   {
     number: '03',
-    title: 'WEB',
-    description: 'Application development',
-    skills: [
-      'React',
-      'TypeScript',
-      'HTML5',
-      'CSS3'
-    ]
-  },
-  {
-    number: '04',
     title: 'DATABASES',
     description: 'Data storage, querying and management',
     skills: [
@@ -95,7 +83,7 @@ const skillGroups = [
     ]
   },
   {
-    number: '05',
+    number: '04',
     title: 'CLOUD & DEPLOYMENT',
     description: 'Platforms and container tooling used in projects',
     skills: [
@@ -107,22 +95,19 @@ const skillGroups = [
     ]
   },
   {
-    number: '06',
+    number: '05',
     title: 'AI & DATA SYSTEMS',
-    description: 'Applied AI, machine learning and federated systems',
+    description: 'Applied AI and integrations',
     skills: [
       'Gmail API',
       'Google Sheets API',
       'Gemini',
       'Groq',
-      'Razorpay',
-      'Qiskit',
-      'XGBoost',
-      'NVIDIA FLARE'
+      'Razorpay'
     ]
   },
   {
-    number: '07',
+    number: '06',
     title: 'TOOLS & CONCEPTS',
     description: 'Engineering workflow and fundamentals',
     skills: [
