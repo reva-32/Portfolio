@@ -95,12 +95,13 @@ export const projects: Project[] = [
     solution: 'QuantumLab connects Python execution and Qiskit circuit workflows to a visual layer so users can inspect circuit behaviour and experiment results while learning quantum-computing concepts.',
     contribution: 'Contributed to the backend integration between Python/Qiskit workflows and the live visualization experience. The project was selected for Round 1 of Smart India Hackathon 2026. The description is kept to the backend and visualization integration rather than claiming an AI tutor or RAG system.',
     stack: ['Python', 'Qiskit', 'Quantum Circuit Simulation'],
-    evidence: 'SIH 2026 Round 1 selection is the verified project milestone. A public repository and deployment URL were not identifiable in the accessible sources, so neither is fabricated.',
+    evidence: 'SIH 2026 Round 1 selection is the verified project milestone. A public code repository is not listed; the deployed project demo is linked below.',
     bullets: [
       'Connects quantum-circuit operations with Python/Qiskit execution.',
       'Returns circuit and result data for visualization.',
       'Focuses on making quantum experiments easier to run and inspect.'
-    ]
+    ],
+    liveLink: 'https://corkscrew-sih-26.vercel.app/'
   },
   {
     key: 'devguard',
