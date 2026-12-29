@@ -5,73 +5,93 @@ export type Project = {
   body: string;
   bullets: string[];
   link?: string;
+  liveLink?: string;
   pypiLink?: string;
 };
 
 export const projects: Project[] = [
   {
-    key: 'scheduler',
-    status: 'ACADEMIC PROJECT · IN DEVELOPMENT',
-    name: 'University Exam Scheduling System',
-    body: 'A practical university examination scheduling system designed to generate conflict-free timetables and simplify faculty-duty allocation for college examinations.',
+    key: 'solar-sleuth',
+    status: 'TOP 7 · GLOBATHON 2026',
+    name: 'SolarSleuth — Solar Performance Diagnostics',
+    body: 'An energy-tech diagnostic system that helps identify underperforming solar inverters by comparing expected and actual generation, then surfacing likely causes for investigation.',
     bullets: [
-      'Uses DSATUR-based graph coloring to allocate courses to examination slots while minimizing scheduling conflicts',
-      'Uses greedy allocation for assigning courses to available examination rooms based on capacity and constraints',
-      'Uses constraint-based teacher assignment to distribute Room → Teacher duties while considering teacher preferences',
-      'Supports consecutive duty allocation for teachers with multiple assignments and helps coordinators manage the generated timetable',
-      'Designed for practical use within the college and currently being refined through discussions with college faculty'
-    ],
-    link: 'https://github.com/reva-32/timetable_system'
+      'Selected among the Top 7 teams out of 113 in Globathon 2026, SRM Energy Track',
+      'Designed schema mapping to normalize inverter telemetry from different data formats',
+      'Built expected-versus-actual generation comparisons using timestamp-aligned readings',
+      'Added root-cause probability outputs to help prioritize potential performance issues',
+      'Created a synthetic two-inverter, 15-minute UTC fixture and 37 pytest schema/integration tests'
+    ]
   },
-
   {
-    key: 'devguard',
-    status: 'SHIPPED · PYPI · OPEN SOURCE',
-    name: 'DevGuard CLI',
-    body: 'An open-source developer security tool that scans codebases for accidentally exposed credentials before sensitive information reaches a remote repository.',
+    key: 'msme',
+    status: 'LIVE · IN DEVELOPMENT · COLLABORATIVE',
+    name: 'MSME-360 — AI-Assisted Business Operations',
+    body: 'A small-business operations platform that connects customer communication with inventory and procurement workflows. The deployed application currently focuses on Gmail-first intake and owner-reviewed automation.',
     bullets: [
-      'Published devguard-cli v1.0.1 as an open-source security package on PyPI',
-      'Detects potential secrets using regex-based patterns combined with Shannon entropy analysis',
-      'Supports manual and pre-commit scanning to catch secrets during development',
-      'Provides configurable detection rules and allowlists to reduce false positives',
-      'Supports file-level scanning and generates developer-facing security reports',
-      'Maintains detailed local audit logs without exposing scanned secret values outside the local system'
+      'Built backend workflows with Node.js, Express and MongoDB, with tenant-aware data separation',
+      'Integrated Gmail OAuth and Pub/Sub-based message ingestion to bring customer requests into a centralized workflow',
+      'Added Gemini-assisted email extraction, summaries and editable reply drafts for owner review',
+      'Connected inventory data through CSV and Google Sheets sources, including reorder-level checks',
+      'Developed vendor selection and owner-approved procurement flows, with order and delivery status tracking',
+      'Deployed the frontend on Vercel and backend on Render; additional channel integrations remain in development'
     ],
-    link: 'https://github.com/reva-32/devguard-cli',
-    pypiLink: 'https://pypi.org/project/devguard-cli/1.0.1/'
+    link: 'https://github.com/reva-32/MSME360',
+    liveLink: 'https://pbl-project-tan.vercel.app/dashboard'
   },
-
   {
     key: 'resurrect',
     status: 'IN DEVELOPMENT',
-    name: 'Razorpay Payment Recovery Engine — Resurrect',
-    body: 'An automated payment-recovery platform that analyzes failed payments and recommends the most appropriate recovery action instead of blindly retrying failed transactions.',
+    name: 'Resurrect — Razorpay Payment Recovery Engine',
+    body: 'A payment-recovery platform that analyzes failed payments and helps merchants choose a recovery action instead of blindly retrying transactions.',
     bullets: [
-      'Analyzes failed-payment information and routes cases toward retry, SMS reminder, or fresh payment-link recovery actions',
-      'Provides merchant-facing analytics to identify failure patterns, prioritize recoverable payments, and understand payment failures',
-      'Includes an interactive chatbot that helps merchants query payment and recovery data and understand why payments are failing',
-      'Uses recovery attempts, AI decisions, SMS logs, and payment history to maintain a traceable recovery workflow',
-      'Integrates Razorpay Payment Links and webhook-based payment updates for the recovery flow',
-      'Includes a synthetic-data environment and live demo flow to demonstrate payment recovery scenarios',
-      'Deployed using Vercel, Render, and MongoDB'
+      'Routes failed-payment cases toward retry, SMS reminder or fresh payment-link recovery actions',
+      'Integrates Razorpay Payment Links and webhook-based payment updates',
+      'Uses merchant-scoped data models, JWT authentication and signature-verified webhooks',
+      'Tracks recovery attempts, AI decisions, SMS logs and payment history',
+      'Includes merchant-facing analytics and a chatbot for querying payment and recovery data',
+      'Deployed using Vercel, Render and MongoDB'
     ],
     link: 'https://github.com/reva-32/Resurrect'
   },
-
   {
-    key: 'msme',
-    status: 'IN DEVELOPMENT · COLLABORATIVE',
-    name: 'MSME 360',
-    body: 'A unified business management platform designed to bring customer orders, business operations, and financial information into a centralized dashboard for small and medium businesses.',
+    key: 'scheduler',
+    status: 'ADOPTED FOR COLLEGE USE',
+    name: 'University Exam Scheduling System',
+    body: 'A university examination scheduling system designed to generate conflict-aware timetables and simplify room and faculty-duty allocation.',
     bullets: [
-      'Centralizes customer orders from multiple communication channels into a single dashboard',
-      'Provides business management features for vendors, finances, invoices, GST reminders, and payment history',
-      'Helps business owners track orders and related payment information without switching between multiple systems',
-      'Includes customer and order management workflows to keep day-to-day business information organized',
-      'AI-assisted workflows are being developed to interpret incoming orders and assist with order processing',
-      'Generates draft customer responses and invoice-related content for business owners to review and approve',
-      'Planned capabilities include additional communication-channel integrations and inventory intelligence',
-      'Currently being expanded with AI-powered order processing and other automation features'
+      'Uses DSATUR graph coloring to allocate courses to examination slots while minimizing clashes',
+      'Implements room allocation based on capacity and scheduling constraints',
+      'Automates teacher-duty assignment while accounting for availability and preferences',
+      'Accepted for use within the college and refined through faculty feedback'
+    ],
+    link: 'https://github.com/reva-32/timetable_system'
+  },
+  {
+    key: 'quantumlab',
+    status: 'SIH 2026 · ROUND 1 SELECTED',
+    name: 'QuantumLab — Interactive Quantum Computing',
+    body: 'A backend-led learning and experimentation platform connecting Python and Qiskit with live visualizations of quantum circuits and results.',
+    bullets: [
+      'Selected for Round 1 of Smart India Hackathon 2026',
+      'Integrated Python execution with Qiskit for quantum circuit workflows',
+      'Built backend functionality to connect circuit operations with live visual output',
+      'Focused on making quantum-computing experiments easier to run and inspect'
     ]
+  },
+  {
+    key: 'devguard',
+    status: 'SHIPPED · PYPI · OPEN SOURCE',
+    name: 'DevGuard CLI — Developer Security Scanner',
+    body: 'An open-source command-line tool that scans codebases for accidentally exposed credentials before sensitive information reaches a remote repository.',
+    bullets: [
+      'Published devguard-cli v1.0.1 on PyPI',
+      'Combines regex-based patterns with Shannon entropy analysis to detect potential secrets',
+      'Supports manual and pre-commit scanning during development',
+      'Provides configurable detection rules and allowlists to reduce false positives',
+      'Maintains local audit logs without exposing scanned secret values'
+    ],
+    link: 'https://github.com/reva-32/devguard-cli',
+    pypiLink: 'https://pypi.org/project/devguard-cli/1.0.1/'
   }
 ];
