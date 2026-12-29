@@ -69,6 +69,7 @@ const skillGroups = [
       'Node.js',
       'Express.js',
       'Flask',
+      'FastAPI',
       'Spring Boot',
       'REST APIs'
     ]
@@ -115,7 +116,9 @@ const skillGroups = [
       'Gemini',
       'Groq',
       'Razorpay',
-      'PayPal (sandbox configuration)'
+      'Qiskit',
+      'XGBoost',
+      'NVIDIA FLARE'
     ]
   },
   {
@@ -756,10 +759,9 @@ function App() {
             <div className="learning-grid">
 
               {[
-                'LLM Engineering & Agentic Workflows',
-                'Cloud-Native Fundamentals',
-                'Kubernetes & Container Orchestration',
-                'Prometheus & Observability',
+                'Backend Engineering & API Design',
+                'Federated Learning & Financial Fraud Research',
+                'LLM-Assisted Automation Workflows',
                 'Cloud Deployment & CI/CD',
                 'Operating Systems',
                 'Computer Networks',
