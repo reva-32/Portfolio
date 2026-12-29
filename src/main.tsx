@@ -667,7 +667,7 @@ function App() {
                 <div className="tl-content">
                   <h4>VIT Chetak Hackathon</h4>
                   <div className="org">ADT · Hackathon Participant</div>
-                  <p>Participated in the VIT Chetak hackathon hosted at ADT, collaborating on a time-bound problem-solving and prototype-building challenge. <a href="https://corkscrew-sih-26.vercel.app/" target="_blank" rel="noreferrer">View project ↗</a></p>
+                  <p>Participated in the VIT Chetak hackathon hosted at ADT, collaborating on a time-bound problem-solving and prototype-building challenge.</p>
                 </div>
               </div>
 
